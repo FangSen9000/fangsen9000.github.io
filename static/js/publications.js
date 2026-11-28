@@ -70,7 +70,7 @@
     return links.map(link => {
       const label = escapeHtml(link.label);
       return `<a href="${escapeHtml(link.url)}">[${label}]</a>`;
-    }).join(' ');
+    }).join(' <span class="pub-link-separator" aria-hidden="true">/</span> ');
   }
 
   function renderKeywords(keywords, md) {

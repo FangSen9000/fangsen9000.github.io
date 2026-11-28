@@ -131,7 +131,18 @@
 }
 
 .pub-all-heading {
-  margin: 6px 0 3px;
+  margin: 6px 0 3px -10px;
+  padding: 3px 14px 4px 10px;
+  border-left: 4px solid #705785;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(112, 87, 133, 0.3) 0%,
+    rgba(132, 109, 151, 0.17) 44%,
+    rgba(155, 137, 170, 0.08) 78%,
+    rgba(176, 162, 188, 0) 100%
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
   color: #202122;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 18px;
@@ -284,6 +295,26 @@
   display: block;
   margin: 0;
   padding: 0;
+}
+
+.pub-container .pub-links {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.92em;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+
+.markdown-section .pub-container .pub-links a,
+.markdown-section .pub-container .pub-links a:visited,
+.markdown-section .pub-container .pub-links a:hover {
+  text-decoration: none;
+}
+
+.pub-container .pub-link-separator {
+  color: #9aa8b5;
+  font-size: 0.88em;
+  font-weight: 400;
+  user-select: none;
 }
 
 .pub-container .pub-title {
