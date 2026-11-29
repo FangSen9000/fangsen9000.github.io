@@ -752,7 +752,7 @@ fn:hover::before {
 
 .social-audience-logo [data-social-followers-count] {
     display: block;
-    font-size: 0.45em;
+    font-size: 0.4em;
     line-height: 1;
     font-weight: 750;
     letter-spacing: -0.025em;
@@ -760,8 +760,8 @@ fn:hover::before {
 
 .social-audience-logo__label {
     display: block;
-    margin-top: 0.12rem;
-    font-size: 0.25em;
+    margin-top: 0.1rem;
+    font-size: 0.22em;
     line-height: 1;
     font-weight: 650;
     letter-spacing: 0.035em;
