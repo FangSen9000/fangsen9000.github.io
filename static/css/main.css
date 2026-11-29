@@ -733,7 +733,7 @@ fn:hover::before {
     position: relative;
     width: 1.45em;
     height: 1em;
-    vertical-align: -0.125em;
+    vertical-align: text-top;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     white-space: nowrap;
     cursor: help;
