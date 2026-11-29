@@ -729,21 +729,23 @@ fn:hover::before {
 }
 
 .social-followers {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    display: inline-block;
+    position: relative;
     width: 1.45em;
     height: 1em;
-    vertical-align: 0.05em;
+    vertical-align: -0.125em;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     white-space: nowrap;
     cursor: help;
 }
 
 .social-followers-copy {
-    display: inline-flex;
+    display: flex;
+    position: absolute;
+    inset: 0;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     line-height: 0.9;
 }
 
