@@ -728,37 +728,41 @@ fn:hover::before {
     position: relative;
 }
 
-.social-followers {
+.social-audience-logo {
     display: inline-block;
     position: relative;
-    width: 1.45em;
+    width: 1.55em;
     height: 1em;
-    vertical-align: text-top;
+    vertical-align: -0.15em;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     white-space: nowrap;
     cursor: help;
 }
 
-.social-followers-copy {
-    display: flex;
+.social-audience-logo__stack {
+    display: grid;
     position: absolute;
     inset: 0;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    line-height: 0.9;
+    justify-items: center;
+    align-content: center;
+    line-height: 1;
 }
 
-.social-followers [data-social-followers-count] {
-    font-size: 0.45em;
-    font-weight: 700;
+.social-audience-logo [data-social-followers-count] {
+    display: block;
+    font-size: 0.48em;
+    line-height: 1;
+    font-weight: 750;
+    letter-spacing: -0.025em;
 }
 
-.social-followers-label {
-    margin-top: 0.18em;
-    font-size: 0.3em;
-    font-weight: 500;
-    letter-spacing: 0.01em;
+.social-audience-logo__label {
+    display: block;
+    margin-top: 0.12rem;
+    font-size: 0.27em;
+    line-height: 1;
+    font-weight: 650;
+    letter-spacing: 0.035em;
 }
 
 .text-wall-banner {
