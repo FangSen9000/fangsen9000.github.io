@@ -743,6 +743,8 @@ fn:hover::before {
     display: grid;
     position: absolute;
     inset: 0;
+    box-sizing: border-box;
+    padding-top: 1px;
     justify-items: center;
     align-content: center;
     line-height: 1;
