@@ -788,7 +788,7 @@
 
             const count = element.querySelector('[data-social-followers-count]');
             const totalInThousands = (Number(metadata.total) / 1000).toFixed(2);
-            count.textContent = `${totalInThousands}K${metadata.exact ? '' : '+'} followers`;
+            count.textContent = `${totalInThousands}K${metadata.exact ? '' : '+'}`;
             const labels = {
                 github: 'GitHub',
                 huggingface: 'Hugging Face',

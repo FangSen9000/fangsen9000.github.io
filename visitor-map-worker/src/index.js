@@ -95,6 +95,48 @@ async function fetchJson(url) {
     return response.json();
 }
 
+function findLinkedInFollowers(searchHtml) {
+    const resultBlocks = [
+        ...(searchHtml.match(/<item\b[\s\S]*?<\/item>/gi) || []),
+        ...(searchHtml.match(/<div[^>]+class="[^"]*\bresult(?:__body|s_links_deep)?\b[^"]*"[\s\S]*?<\/div>\s*<\/div>/gi) || [])
+    ];
+    for (const block of resultBlocks) {
+        const text = block
+            .replace(/&quot;/gi, '"')
+            .replace(/&#x27;|&#39;/gi, "'")
+            .replace(/&amp;/gi, '&')
+            .replace(/<[^>]+>/g, ' ')
+            .replace(/\s+/g, ' ');
+        if (!/linkedin\.com\/in\/fangsen(?:\b|\/)/i.test(text) || !/\bSen Fang\b/i.test(text)) continue;
+        const match = text.match(/([\d,.]+\s*[KMB]?)\+?\s+followers\b/i);
+        const followers = parseCompactCount(match?.[1]);
+        if (followers !== null) return { followers, display: match[0].replace(/\s+followers$/i, '') };
+    }
+    return null;
+}
+
+async function searchLinkedInFollowers() {
+    const query = encodeURIComponent('site:linkedin.com/in/fangsen "Sen Fang" followers');
+    const searches = [
+        `https://www.bing.com/search?format=rss&q=${query}`,
+        `https://html.duckduckgo.com/html/?q=${query}`
+    ];
+    const results = await Promise.allSettled(searches.map(fetchText));
+    for (const result of results) {
+        if (result.status !== 'fulfilled') continue;
+        const match = findLinkedInFollowers(result.value);
+        if (match) {
+            return {
+                followers: match.followers,
+                exact: false,
+                display: `${match.display} (public search snapshot)`,
+                source: 'linkedin-public-search'
+            };
+        }
+    }
+    throw new Error('LinkedIn follower count was not found in public search results');
+}
+
 async function collectSocialStats() {
     const tasks = {
         github: async () => {
@@ -123,7 +165,8 @@ async function collectSocialStats() {
             if (followers === null) throw new Error('Xiaohongshu follower count was not found');
             const exact = !/[+KMB]/i.test(match[1]);
             return { followers, exact, display: match[1], source: 'xiaohongshu-public-profile' };
-        }
+        },
+        linkedin: searchLinkedInFollowers
     };
 
     const settled = await Promise.all(Object.entries(tasks).map(async ([platform, task]) => {
@@ -135,7 +178,6 @@ async function collectSocialStats() {
             return [platform, SOCIAL_FALLBACKS[platform] || { error: String(error) }];
         }
     }));
-    settled.push(['linkedin', SOCIAL_FALLBACKS.linkedin]);
     return Object.fromEntries(settled.filter(([, value]) => Number.isFinite(value.followers)));
 }
 
@@ -143,13 +185,7 @@ async function refreshSocialStats(env) {
     const platforms = await collectSocialStats();
     const updatedAt = new Date().toISOString();
     const statements = Object.entries(platforms).map(([platform, value]) => {
-        const conflictAction = value.source.endsWith('-fallback') ? `UPDATE SET
-            followers = excluded.followers,
-            exact = excluded.exact,
-            display = excluded.display,
-            source = excluded.source,
-            updated_at = excluded.updated_at
-            WHERE social_stats.source LIKE '%-fallback'` : `UPDATE SET
+        const conflictAction = value.source.endsWith('-fallback') ? 'NOTHING' : `UPDATE SET
             followers = excluded.followers,
             exact = excluded.exact,
             display = excluded.display,
