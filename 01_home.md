@@ -254,7 +254,7 @@ As the largest field of AI, computer vision has the world's largest community of
 
 </div>
 
-## Talks
+## Talks & Media Coverage
 
 - **Conversations on the Present and Future of Sign Language Generation (2024–2026)**
   - **Summary:** Discussions with Amazon, Swiss Television, Waterloo, Dicpta Inc., and Mo-Sys Inc. on the current state, limitations, and future directions of sign language generation.
