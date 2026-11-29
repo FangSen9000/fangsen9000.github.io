@@ -44,10 +44,11 @@ I am open to academic/industrial collaborations, and please drop me an email if 
 
 <div id="selected-news" class="tab-content news active">
 
+- **2026.11** After two years of work, [Unified Law](https://world-snapshot.github.io/WSMs/) is now public. The journey took me through excitement, sleepless nights, pain, confusion, numbness, and, at last, relief—it is complete.
 - **2026.4** One paper was accepted by <a href="https://icml.cc/Conferences/2026" class="venue-accent">ICML 2026</a>, Seoul, South Korea.
 - **2026.4** One paper was accepted and nominated as the <span class="special-accent">Best Paper Award</span> by <a href="https://2026.aclweb.org/" class="venue-accent">ACL 2026 Main Conference</a>, San Diego, California, USA.
 - **2025.3** According to the plan from a year ago, I will join [Hedra Inc.](https://www.hedra.com/) to research foundational video generation models.
-- **2024.12** An amazing day. Maybe I was inspired by God, or maybe I found my lifelong career.
+- **2024.12** An amazing day. Maybe I was inspired by God, or maybe I found my lifelong career: God inspired me to train the world itself.
 - **2024.6** I got the [Best Bachelor's Thesis](https://jwc.henu.edu.cn/info/2145/8713.htm) award of [Henan University](https://en.wikipedia.org/wiki/Henan_University).
 - **2024.2** I have received the offer of dream advisor and will start my doctoral career.
 
@@ -55,13 +56,14 @@ I am open to academic/industrial collaborations, and please drop me an email if 
 
 <div id="all-news" class="tab-content news">
 
+- **2026.11** After two years of work, [Unified Law](https://world-snapshot.github.io/WSMs/) is now public. The journey took me through excitement, sleepless nights, pain, confusion, numbness, and, at last, relief—it is complete.
 - **2026.4** One paper was accepted by <a href="https://icml.cc/Conferences/2026" class="venue-accent">ICML 2026</a>, Seoul, South Korea.
 - **2026.4** One paper was accepted and nominated as the <span class="special-accent">Best Paper Award</span> by <a href="https://2026.aclweb.org/" class="venue-accent">ACL 2026 Main Conference</a>, San Diego, California, USA.
 - **2025.9** One app was accepted by <a href="https://iccv.thecvf.com/Conferences/2025/CallForDemos" class="venue-accent">ICCV 2025 Demo Track</a>, Honolulu, Hawaii, USA.
 - **2025.7** One paper was accepted by <a href="https://cv4a11y.github.io/ICCV2025/index.html" class="venue-accent">ICCV 2025 CV4A11y</a>, Honolulu, Hawaii, USA.
 - **2025.4** One paper was accepted by <a href="https://sites.google.com/view/fmllmgm-fg25" class="venue-accent">IEEE 2025 FG FM&LLM&GM</a>, Clearwater, Florida, USA.
 - **2025.3** According to the plan from a year ago, I will join [Hedra Inc.](https://www.hedra.com/) to research foundational video generation models.
-- **2024.12** An amazing day. Maybe I was inspired by God, or maybe I found my lifelong career.
+- **2024.12** An amazing day. Maybe I was inspired by God, or maybe I found my lifelong career: God inspired me to train the world itself.
 - **2024.6** I got the [Best Bachelor's Thesis](https://jwc.henu.edu.cn/info/2145/8713.htm) award of [Henan University](https://en.wikipedia.org/wiki/Henan_University).
 - **2024.2** I have received the offer of dream advisor and will start my doctoral career.
 <!--
