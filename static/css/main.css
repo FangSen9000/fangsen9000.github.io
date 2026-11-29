@@ -736,7 +736,6 @@ fn:hover::before {
     vertical-align: -0.15em;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     white-space: nowrap;
-    cursor: help;
 }
 
 .social-audience-logo__stack {
