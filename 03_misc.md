@@ -3,7 +3,7 @@
 <!--
 - [My Slack Channel](https://join.slack.com/t/senfanglab/shared_invite/zt-3e9y3e85d-jQu5Jt7UDYyEDfkuGCdJWA): I hope to work more closely with contributors or academic developers, perhaps this is necessary.
 -->
-- <img src="logo/WS.png" class="inline-logo">[World Snapshot Discord/QQ/WeChat](https://github.com/World-Snapshot/ControlWorld/issues/2): The chat and communication community group of World Snapshot Org, mainly for users.
+- <img src="logo/WS.png" class="inline-logo">[World Snapshot Discord/QQ/WeChat](https://github.com/World-Snapshot/ControlWorld/issues/1): The chat and communication community group of World Snapshot Org, mainly for users.
 - <img src="logo/signerx.png" class="inline-logo">[SignerX](https://github.com/SignerX): Create Top-level Sign Language Technology.
 - <img src="logo/EECSapp.png" class="inline-logo">[CS MS/PhD Lab](https://github.com/CSPhDApp): 26-30 Fall PhD Application Discussion Group.
 - <img src="logo/lighthenu.png" class="inline-logo">[HENU-CS](https://github.com/HENU-CS): Organization I initiated: Survival Handbook/Study Abroad Handbook (生存/飞跃手册) of HENU.
@@ -53,8 +53,20 @@
 
 <div class="repo-card">
 <div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/World-Snapshot/wsg" class="repo-card-name" target="_blank">World-Snapshot/<strong>wsg</strong></a> <span class="repo-card-badge">Data Format</span></div>
-<div class="repo-card-desc" data-repo="World-Snapshot/wsg">World Snapshot Graphics (WSG/WSV), the unified world-frame data format and its tools.</div>
+<div class="repo-card-desc" data-repo="World-Snapshot/wsg" data-preserve-description>World Snapshot Graphics (WSG/WSV), the unified world-frame data format and its tools.</div>
 <div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#3572A5"></span>Python</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/World-Snapshot/wsg?style=social" alt="stars"><img src="https://img.shields.io/github/forks/World-Snapshot/wsg?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/World-Snapshot/wsg_reader" class="repo-card-name" target="_blank">World-Snapshot/<strong>wsg_reader</strong></a> <span class="repo-card-badge">Tool</span></div>
+<div class="repo-card-desc" data-repo="World-Snapshot/wsg_reader">A concise standalone reader for World Snapshot Graphics data.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#3572A5"></span>Python</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/World-Snapshot/wsg_reader?style=social" alt="stars"><img src="https://img.shields.io/github/forks/World-Snapshot/wsg_reader?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/World-Snapshot/100-percent-multimodal-fusion" class="repo-card-name" target="_blank">World-Snapshot/<strong>100-percent-multimodal-fusion</strong></a> <span class="repo-card-badge">Experiment</span></div>
+<div class="repo-card-desc" data-repo="World-Snapshot/100-percent-multimodal-fusion">Experiments evaluating the multimodal-fusion capabilities of WSG.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#DA5B0B"></span>Jupyter Notebook</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/World-Snapshot/100-percent-multimodal-fusion?style=social" alt="stars"><img src="https://img.shields.io/github/forks/World-Snapshot/100-percent-multimodal-fusion?style=social" alt="forks"></span></div>
 </div>
 
 <div class="repo-card">
@@ -90,6 +102,30 @@
 
 <h3>Sign Language</h3>
 <div class="repo-grid">
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/SignerX/Stable-Signer-V3" class="repo-card-name" target="_blank">SignerX/<strong>Stable-Signer-V3</strong></a> <span class="repo-card-badge">Project Page</span></div>
+<div class="repo-card-desc" data-repo="SignerX/Stable-Signer-V3">Stable Signer V3: 4D Deformable Primitive Splatting Is All You Need for Sign Language Production.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#e34c26"></span>HTML</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/SignerX/Stable-Signer-V3?style=social" alt="stars"><img src="https://img.shields.io/github/forks/SignerX/Stable-Signer-V3?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/SignerX/SignX" class="repo-card-name" target="_blank">SignerX/<strong>SignX</strong></a> <span class="repo-card-badge">Project Page</span></div>
+<div class="repo-card-desc" data-repo="SignerX/SignX">SignX: Continuous Sign Recognition in Compact Pose-Rich Latent Space.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#f1e05a"></span>JavaScript</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/SignerX/SignX?style=social" alt="stars"><img src="https://img.shields.io/github/forks/SignerX/SignX?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/SignerX/SignVerse-2M" class="repo-card-name" target="_blank">SignerX/<strong>SignVerse-2M</strong></a> <span class="repo-card-badge">Project Page</span></div>
+<div class="repo-card-desc" data-repo="SignerX/SignVerse-2M">SignVerse-2M: A Two-Million-Clip Pose-Native Universe of 55+ Sign Languages.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#e34c26"></span>HTML</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/SignerX/SignVerse-2M?style=social" alt="stars"><img src="https://img.shields.io/github/forks/SignerX/SignVerse-2M?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/SignLLM/signllm.github.io" class="repo-card-name" target="_blank">SignLLM/<strong>signllm.github.io</strong></a> <span class="repo-card-badge">Project Page</span></div>
+<div class="repo-card-desc" data-repo="SignLLM/signllm.github.io">Project page of SignLLM: Sign Language Production Large Language Models.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#e34c26"></span>HTML</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/SignLLM/signllm.github.io?style=social" alt="stars"><img src="https://img.shields.io/github/forks/SignLLM/signllm.github.io?style=social" alt="forks"></span></div>
+</div>
 
 <div class="repo-card">
 <div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/SignLLM/Prompt2Sign" class="repo-card-name" target="_blank">SignLLM/<strong>Prompt2Sign</strong></a> <span class="repo-card-badge">Dataset</span></div>
@@ -153,6 +189,12 @@
 <div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/HENU-CS/SurvivalHandbook" class="repo-card-name" target="_blank">HENU-CS/<strong>SurvivalHandbook</strong></a> <span class="repo-card-badge">Guide</span></div>
 <div class="repo-card-desc" data-repo="HENU-CS/SurvivalHandbook">HENU Survival Handbook / Study Abroad Handbook （河大生存/飞跃手册）</div>
 <div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#e34c26"></span>HTML</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/HENU-CS/SurvivalHandbook?style=social" alt="stars"><img src="https://img.shields.io/github/forks/HENU-CS/SurvivalHandbook?style=social" alt="forks"></span></div>
+</div>
+
+<div class="repo-card">
+<div class="repo-card-header"><svg class="repo-card-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 12 16" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"></path></svg> <a href="https://github.com/HENU-CS/awesome-cs" class="repo-card-name" target="_blank">HENU-CS/<strong>awesome-cs</strong></a> <span class="repo-card-badge">Course Resources</span></div>
+<div class="repo-card-desc" data-repo="HENU-CS/awesome-cs">Undergraduate computer science coursework references for Henan University.</div>
+<div class="repo-card-footer"><span class="repo-lang"><span class="repo-lang-dot" style="background:#3572A5"></span>Python</span><span class="repo-badges"><img src="https://img.shields.io/github/stars/HENU-CS/awesome-cs?style=social" alt="stars"><img src="https://img.shields.io/github/forks/HENU-CS/awesome-cs?style=social" alt="forks"></span></div>
 </div>
 
 <div class="repo-card">

@@ -1,4 +1,12 @@
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8' };
+const SOCIAL_FALLBACKS = {
+    github: { followers: 65, exact: false, display: '65 (public snapshot)', source: 'public-api-fallback' },
+    huggingface: { followers: 1, exact: false, display: '1 (public snapshot)', source: 'public-api-fallback' },
+    x: { followers: 107, exact: false, display: '107 (public snapshot)', source: 'public-api-fallback' },
+    threads: { followers: 2, exact: false, display: '2 (public snapshot)', source: 'public-profile-fallback' },
+    xiaohongshu: { followers: 68, exact: false, display: '68 (public snapshot)', source: 'public-profile-fallback' },
+    linkedin: { followers: 129, exact: false, display: '129 (public snapshot)', source: 'public-search-fallback' }
+};
 
 function allowedOrigins(env) {
     return (env.ALLOWED_ORIGINS || '')
@@ -58,6 +66,130 @@ function roundedCoordinate(value) {
 
 function safeText(value, maxLength) {
     return typeof value === 'string' ? value.trim().slice(0, maxLength) : '';
+}
+
+function parseCompactCount(value) {
+    const text = String(value || '').replace(/,/g, '').trim();
+    const match = text.match(/([\d.]+)\s*([KMB])?/i);
+    if (!match) return null;
+    const multipliers = { K: 1e3, M: 1e6, B: 1e9 };
+    const number = Number(match[1]) * (multipliers[(match[2] || '').toUpperCase()] || 1);
+    return Number.isFinite(number) ? Math.floor(number) : null;
+}
+
+async function fetchText(url) {
+    const response = await fetch(url, {
+        headers: { 'User-Agent': 'Sen-Fang-homepage-social-counter/1.0' },
+        signal: AbortSignal.timeout(8000)
+    });
+    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+    return response.text();
+}
+
+async function fetchJson(url) {
+    const response = await fetch(url, {
+        headers: { 'User-Agent': 'Sen-Fang-homepage-social-counter/1.0' },
+        signal: AbortSignal.timeout(8000)
+    });
+    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+    return response.json();
+}
+
+async function collectSocialStats() {
+    const tasks = {
+        github: async () => {
+            const data = await fetchJson('https://api.github.com/users/FangSen9000');
+            return { followers: Number(data.followers), exact: true, source: 'github-api' };
+        },
+        huggingface: async () => {
+            const data = await fetchJson('https://huggingface.co/api/users/FangSen9000/overview');
+            return { followers: Number(data.numFollowers), exact: true, source: 'huggingface-api' };
+        },
+        x: async () => {
+            const data = await fetchJson('https://api.fxtwitter.com/SenFang01');
+            return { followers: Number(data.user?.followers), exact: true, source: 'fxtwitter-api' };
+        },
+        threads: async () => {
+            const html = await fetchText('https://www.threads.com/@senfang01');
+            const match = html.match(/content="([\d,.]+\s*[KMB]?)\s+Followers\b/i);
+            const followers = parseCompactCount(match?.[1]);
+            if (followers === null) throw new Error('Threads follower count was not found');
+            return { followers, exact: !/[KMB]/i.test(match[1]), display: match[1], source: 'threads-public-profile' };
+        },
+        xiaohongshu: async () => {
+            const html = await fetchText('https://www.xiaohongshu.com/user/profile/671ed236000000000d026aad');
+            const match = html.match(/(?:"|\\")type(?:"|\\")\s*:\s*(?:"|\\")fans(?:"|\\")[\s\S]{0,240}?(?:"|\\")count(?:"|\\")\s*:\s*(?:"|\\")([^"\\]+)(?:"|\\")/i);
+            const followers = parseCompactCount(match?.[1]);
+            if (followers === null) throw new Error('Xiaohongshu follower count was not found');
+            const exact = !/[+KMB]/i.test(match[1]);
+            return { followers, exact, display: match[1], source: 'xiaohongshu-public-profile' };
+        }
+    };
+
+    const settled = await Promise.all(Object.entries(tasks).map(async ([platform, task]) => {
+        try {
+            const result = await task();
+            if (!Number.isFinite(result.followers) || result.followers < 0) throw new Error('Invalid follower count');
+            return [platform, result];
+        } catch (error) {
+            return [platform, SOCIAL_FALLBACKS[platform] || { error: String(error) }];
+        }
+    }));
+    settled.push(['linkedin', SOCIAL_FALLBACKS.linkedin]);
+    return Object.fromEntries(settled.filter(([, value]) => Number.isFinite(value.followers)));
+}
+
+async function refreshSocialStats(env) {
+    const platforms = await collectSocialStats();
+    const updatedAt = new Date().toISOString();
+    const statements = Object.entries(platforms).map(([platform, value]) => {
+        const conflictAction = value.source.endsWith('-fallback') ? `UPDATE SET
+            followers = excluded.followers,
+            exact = excluded.exact,
+            display = excluded.display,
+            source = excluded.source,
+            updated_at = excluded.updated_at
+            WHERE social_stats.source LIKE '%-fallback'` : `UPDATE SET
+            followers = excluded.followers,
+            exact = excluded.exact,
+            display = excluded.display,
+            source = excluded.source,
+            updated_at = excluded.updated_at`;
+        return env.DB.prepare(`
+        INSERT INTO social_stats (platform, followers, exact, display, source, updated_at)
+        VALUES (?, ?, ?, ?, ?, ?)
+        ON CONFLICT(platform) DO ${conflictAction}
+    `).bind(platform, value.followers, value.exact ? 1 : 0, value.display || String(value.followers), value.source, updatedAt);
+    });
+    if (statements.length) await env.DB.batch(statements);
+    return getSocialStats(env);
+}
+
+async function getSocialStats(env) {
+    const result = await env.DB.prepare(`
+        SELECT platform, followers, exact, display, source, updated_at
+        FROM social_stats
+        ORDER BY platform
+    `).all();
+    const platforms = Object.fromEntries(result.results.map(row => [row.platform, {
+        followers: Number(row.followers),
+        exact: Boolean(row.exact),
+        display: row.display,
+        source: row.source
+    }]));
+    const values = Object.values(platforms);
+    return {
+        total: values.reduce((sum, item) => sum + item.followers, 0),
+        exact: values.length === 6 && values.every(item => item.exact),
+        platforms,
+        updatedAt: result.results.reduce((latest, row) => row.updated_at > latest ? row.updated_at : latest, '')
+    };
+}
+
+async function socialStats(request, env) {
+    let stats = await getSocialStats(env);
+    if (Object.keys(stats.platforms).length < 6) stats = await refreshSocialStats(env);
+    return json(request, env, stats, 200, { 'Cache-Control': 'public, max-age=3600' });
 }
 
 function isLikelyBot(request) {
@@ -192,6 +324,9 @@ export default {
                 'Cache-Control': 'public, max-age=60'
             });
         }
+        if (url.pathname === '/api/social' && request.method === 'GET') {
+            return socialStats(request, env);
+        }
         if (url.pathname === '/api/export' && request.method === 'GET') {
             return exportData(request, env);
         }
@@ -202,9 +337,12 @@ export default {
     },
 
     async scheduled(_controller, env) {
-        await env.DB.prepare(`
-            DELETE FROM visitor_days
-            WHERE day < date('now', '-8 days')
-        `).run();
+        await Promise.all([
+            env.DB.prepare(`
+                DELETE FROM visitor_days
+                WHERE day < date('now', '-8 days')
+            `).run(),
+            refreshSocialStats(env)
+        ]);
     }
 };

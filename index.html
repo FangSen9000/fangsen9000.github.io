@@ -426,7 +426,7 @@
                 initFootnotes();
 
                 // Fetch GitHub repo descriptions for repo cards
-                fetchRepoDescriptions();
+                fetchRepoDescriptions().then(fetchSocialFollowers);
 
                 // Load optional code and visitor-map assets only when needed
                 initializeCodeHighlighting(element);
@@ -727,7 +727,9 @@
                         forks: Number(data.forks_count) || 0
                     })
                 );
-                if (metadata?.description) el.textContent = metadata.description;
+                if (metadata?.description && !el.hasAttribute('data-preserve-description')) {
+                    el.textContent = metadata.description;
+                }
                 return metadata ? { ...metadata, led: !el.hasAttribute('data-contributed-only') } : null;
             });
 
@@ -770,6 +772,35 @@
                 summary.querySelector('[data-total-stars]').textContent = formatThousands(totals.stars);
                 summary.querySelector('[data-total-forks]').textContent = formatThousands(totals.forks);
             }
+        }
+
+        async function fetchSocialFollowers() {
+            const element = document.querySelector('[data-social-followers]');
+            if (!element) return;
+            const cache = readProjectCache();
+            const metadata = await fetchProjectMetadata(
+                cache,
+                'social:combined-followers-v2',
+                element.dataset.endpoint,
+                data => data
+            );
+            if (!metadata || !Number.isFinite(Number(metadata.total))) return;
+
+            const count = element.querySelector('[data-social-followers-count]');
+            const totalInThousands = (Number(metadata.total) / 1000).toFixed(2);
+            count.textContent = `${totalInThousands}K${metadata.exact ? '' : '+'} followers`;
+            const labels = {
+                github: 'GitHub',
+                huggingface: 'Hugging Face',
+                x: 'X',
+                threads: 'Threads',
+                linkedin: 'LinkedIn',
+                xiaohongshu: 'Xiaohongshu'
+            };
+            const details = Object.entries(metadata.platforms || {}).map(([platform, value]) =>
+                `${labels[platform] || platform}: ${value.display || Number(value.followers).toLocaleString()}`
+            );
+            element.title = `Combined followers (not unique people)\n${details.join('\n')}`;
         }
 
         // 为标题添加锚点链接的函数
