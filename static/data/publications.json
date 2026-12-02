@@ -58,7 +58,8 @@
         { "label": "ControlWorld", "url": "https://github.com/World-Snapshot/ControlWorld" },
         { "label": "Document", "url": "https://world-snapshot.github.io/doc/index.html" },
         { "label": "Huggingface Model", "url": "https://huggingface.co/World-Snapshot/WSM_v1" },
-        { "label": "Live Demo", "url": "https://huggingface.co/spaces/FangSen9000/WSM-ControlWorld" },
+        { "label": "Live Demo on HF Space", "url": "https://huggingface.co/spaces/FangSen9000/WSM-ControlWorld" },
+        { "label": "Live Demo on HF ZeroGPU", "url": "https://huggingface.co/spaces/FangSen9000/WSM-ZeroGPU" },
         { "label": "PyPI", "url": "https://github.com/World-Snapshot/WSMs#installation" },
         { "label": "WSMPipeline", "url": "https://github.com/World-Snapshot/WSMs#inference" }
       ],

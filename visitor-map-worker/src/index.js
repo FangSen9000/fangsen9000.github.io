@@ -5,7 +5,8 @@ const SOCIAL_FALLBACKS = {
     x: { followers: 107, exact: false, display: '107 (public snapshot)', source: 'public-api-fallback' },
     threads: { followers: 2, exact: false, display: '2 (public snapshot)', source: 'public-profile-fallback' },
     xiaohongshu: { followers: 68, exact: false, display: '68 (public snapshot)', source: 'public-profile-fallback' },
-    linkedin: { followers: 129, exact: false, display: '129 (public snapshot)', source: 'public-search-fallback' }
+    linkedin: { followers: 129, exact: false, display: '129 (public snapshot)', source: 'public-search-fallback' },
+    zhihu: { followers: 0, exact: false, display: '0 (initial snapshot)', source: 'official-api-fallback' }
 };
 
 function allowedOrigins(env) {
@@ -137,7 +138,26 @@ async function searchLinkedInFollowers() {
     throw new Error('LinkedIn follower count was not found in public search results');
 }
 
-async function collectSocialStats() {
+async function fetchZhihuFollowers(env) {
+    if (!env.ZHIHU_ACCESS_SECRET) throw new Error('ZHIHU_ACCESS_SECRET is not configured');
+    const response = await fetch('https://developer.zhihu.com/api/v1/user/creator_account_stats?ContentType=all', {
+        headers: {
+            'Authorization': `Bearer ${env.ZHIHU_ACCESS_SECRET}`,
+            'X-Request-Timestamp': String(Math.floor(Date.now() / 1000)),
+            'Content-Type': 'application/json',
+            'User-Agent': 'Sen-Fang-homepage-social-counter/1.0'
+        },
+        signal: AbortSignal.timeout(8000)
+    });
+    if (!response.ok) throw new Error(`Zhihu creator stats: HTTP ${response.status}`);
+    const payload = await response.json();
+    if (Number(payload.Code) !== 0) throw new Error(`Zhihu creator stats: ${payload.Message || 'API error'}`);
+    const followers = Number(payload.Data?.Followers?.Total ?? payload.Data?.CreationCounts?.Follower);
+    if (!Number.isFinite(followers) || followers < 0) throw new Error('Zhihu follower count was not found');
+    return { followers, exact: true, source: 'zhihu-official-api' };
+}
+
+async function collectSocialStats(env) {
     const tasks = {
         github: async () => {
             const data = await fetchJson('https://api.github.com/users/FangSen9000');
@@ -166,7 +186,8 @@ async function collectSocialStats() {
             const exact = !/[+KMB]/i.test(match[1]);
             return { followers, exact, display: match[1], source: 'xiaohongshu-public-profile' };
         },
-        linkedin: searchLinkedInFollowers
+        linkedin: searchLinkedInFollowers,
+        zhihu: () => fetchZhihuFollowers(env)
     };
 
     const settled = await Promise.all(Object.entries(tasks).map(async ([platform, task]) => {
@@ -175,6 +196,7 @@ async function collectSocialStats() {
             if (!Number.isFinite(result.followers) || result.followers < 0) throw new Error('Invalid follower count');
             return [platform, result];
         } catch (error) {
+            console.warn(`Social stats refresh failed for ${platform}: ${error instanceof Error ? error.message : String(error)}`);
             return [platform, SOCIAL_FALLBACKS[platform] || { error: String(error) }];
         }
     }));
@@ -182,7 +204,7 @@ async function collectSocialStats() {
 }
 
 async function refreshSocialStats(env) {
-    const platforms = await collectSocialStats();
+    const platforms = await collectSocialStats(env);
     const updatedAt = new Date().toISOString();
     const statements = Object.entries(platforms).map(([platform, value]) => {
         const conflictAction = value.source.endsWith('-fallback') ? 'NOTHING' : `UPDATE SET
@@ -216,16 +238,40 @@ async function getSocialStats(env) {
     const values = Object.values(platforms);
     return {
         total: values.reduce((sum, item) => sum + item.followers, 0),
-        exact: values.length === 6 && values.every(item => item.exact),
+        exact: values.length === 7 && values.every(item => item.exact),
         platforms,
         updatedAt: result.results.reduce((latest, row) => row.updated_at > latest ? row.updated_at : latest, '')
     };
 }
 
 async function socialStats(request, env) {
-    let stats = await getSocialStats(env);
-    if (Object.keys(stats.platforms).length < 6) stats = await refreshSocialStats(env);
-    return json(request, env, stats, 200, { 'Cache-Control': 'public, max-age=3600' });
+    return json(request, env, await getSocialStats(env), 200, { 'Cache-Control': 'public, max-age=3600' });
+}
+
+async function isAuthorizedHomepageDeployment(request) {
+    const authorization = request.headers.get('Authorization') || '';
+    if (!authorization.startsWith('Bearer ')) return false;
+    const response = await fetch('https://api.github.com/installation/repositories?per_page=100', {
+        headers: {
+            'Authorization': authorization,
+            'Accept': 'application/vnd.github+json',
+            'X-GitHub-Api-Version': '2022-11-28',
+            'User-Agent': 'Sen-Fang-homepage-social-counter/1.0'
+        },
+        signal: AbortSignal.timeout(8000)
+    });
+    if (!response.ok) return false;
+    const payload = await response.json();
+    return Array.isArray(payload.repositories)
+        && payload.repositories.some(repository => repository.full_name === 'FangSen9000/fangsen9000.github.io');
+}
+
+async function refreshSocialStatsFromDeployment(request, env) {
+    if (!await isAuthorizedHomepageDeployment(request)) {
+        return json(request, env, { error: 'Unauthorized' }, 401, { 'Cache-Control': 'no-store' });
+    }
+    const stats = await refreshSocialStats(env);
+    return json(request, env, stats, 200, { 'Cache-Control': 'no-store' });
 }
 
 function isLikelyBot(request) {
@@ -363,6 +409,9 @@ export default {
         if (url.pathname === '/api/social' && request.method === 'GET') {
             return socialStats(request, env);
         }
+        if (url.pathname === '/api/social/refresh' && request.method === 'POST') {
+            return refreshSocialStatsFromDeployment(request, env);
+        }
         if (url.pathname === '/api/export' && request.method === 'GET') {
             return exportData(request, env);
         }
@@ -373,12 +422,9 @@ export default {
     },
 
     async scheduled(_controller, env) {
-        await Promise.all([
-            env.DB.prepare(`
-                DELETE FROM visitor_days
-                WHERE day < date('now', '-8 days')
-            `).run(),
-            refreshSocialStats(env)
-        ]);
+        await env.DB.prepare(`
+            DELETE FROM visitor_days
+            WHERE day < date('now', '-8 days')
+        `).run();
     }
 };

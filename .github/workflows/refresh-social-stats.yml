@@ -1,0 +1,24 @@
+name: Refresh social follower snapshot
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh the cached social follower totals
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl --fail --show-error --silent --retry 3 \
+            --request POST \
+            --header "Authorization: Bearer ${GH_TOKEN}" \
+            https://fangsen-visitor-map.fangsen2024.workers.dev/api/social/refresh

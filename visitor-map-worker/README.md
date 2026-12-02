@@ -49,6 +49,16 @@ of the design, not an optional convenience.
    npx.cmd wrangler secret put EXPORT_TOKEN
    ```
 
+   To include the current Zhihu follower count in the social total, also create
+   an Access Secret in the Zhihu Data Open Platform account for `whileFish`,
+   then store it only as a Worker secret:
+
+   ```powershell
+   npx.cmd wrangler secret put ZHIHU_ACCESS_SECRET
+   ```
+
+   Do not add the Access Secret to this repository or to `wrangler.toml`.
+
 6. Create the tables and deploy:
 
    ```powershell
@@ -58,6 +68,15 @@ of the design, not an optional convenience.
 
 7. Copy the deployed Worker URL into the `data-endpoint` attribute of the
    visitor map in `01_home.md`. Do not include a trailing slash.
+
+## Social follower refresh
+
+The public `GET /api/social` endpoint only reads the latest cached snapshot and
+never contacts social platforms during a page visit. A push to the `main`
+branch runs `.github/workflows/refresh-social-stats.yml`. The Worker validates
+that workflow's short-lived GitHub token before `POST /api/social/refresh`
+updates the seven-platform snapshot. The daily Worker schedule only removes old
+anonymous visitor hashes; it does not refresh follower data.
 
 ## Backups you control
 
