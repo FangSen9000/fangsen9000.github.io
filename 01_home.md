@@ -256,6 +256,10 @@ As the largest field of AI, computer vision has the world's largest community of
 
 ## Talks & Media Coverage
 
+- **Reports on Unified Law and World Snapshot Models (WSMs)**
+  - **Summary:** My work was reported by China's top-tier media (whose readers are almost all researchers).
+  - [世界快照模型登场？统一数千视觉任务的隧穿网络！](https://mp.weixin.qq.com/s/_bWhkcpGQlVXItUm-eBQKA) - 我爱计算机视觉<fn>World Snapshot Model Debuts? A Tunneling Network That Unifies Thousands of Visual Tasks! — I Love Computer Vision</fn>
+
 - **Conversations on the Present and Future of Sign Language Generation (2024–2026)**
   - **Summary:** Discussions with Amazon, Swiss Television, Waterloo, Dicpta Inc., and Mo-Sys Inc. on the current state, limitations, and future directions of sign language generation.
   - **Media Coverage:** [New Scientist](https://www.newscientist.com/) (5+ million readers)
