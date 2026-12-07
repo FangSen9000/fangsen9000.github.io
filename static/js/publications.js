@@ -69,7 +69,11 @@
   function renderLinks(links) {
     return links.map(link => {
       const label = escapeHtml(link.label);
-      return `<a href="${escapeHtml(link.url)}">[${label}]</a>`;
+      const logoClass = link.logoWhiteBackground ? ' inline-logo white-background-logo' : ' inline-logo';
+      const logo = link.logo
+        ? `<img src="${escapeHtml(link.logo)}" class="${logoClass.trim()}" alt="${escapeHtml(link.logoAlt || '')}">`
+        : '';
+      return `<a href="${escapeHtml(link.url)}" data-render-markdown="false">[${logo}${label}]</a>`;
     }).join(' <span class="pub-link-separator" aria-hidden="true">/</span> ');
   }
 

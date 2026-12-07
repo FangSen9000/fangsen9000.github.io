@@ -236,8 +236,15 @@
         function prepareRenderedContent(fragment) {
             preparePublicationTranslationLines(fragment);
             fragment.querySelectorAll('img').forEach(img => {
-                img.loading = 'lazy';
                 img.decoding = 'async';
+                // Small inline logos are part of the surrounding text. Loading them
+                // immediately preserves their natural aspect ratio and avoids an
+                // alt-text-sized placeholder before a deferred image is activated.
+                if (img.classList.contains('inline-logo')) {
+                    img.loading = 'eager';
+                    return;
+                }
+                img.loading = 'lazy';
                 if (img.closest('.tab-content:not(.active)') && img.hasAttribute('src')) {
                     img.dataset.src = img.getAttribute('src');
                     img.dataset.loadWhen = 'tab';

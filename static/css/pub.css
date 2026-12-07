@@ -310,6 +310,16 @@
   text-decoration: none;
 }
 
+.pub-container .pub-item .pub-content .pub-links img.inline-logo {
+  display: inline;
+  width: auto;
+  height: 1.1em;
+  max-width: none;
+  margin: 0 2px 0 0;
+  border: 0;
+  vertical-align: middle;
+}
+
 .pub-container .pub-link-separator {
   color: #9aa8b5;
   font-size: 0.88em;

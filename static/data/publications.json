@@ -56,16 +56,24 @@
         { "label": "Project Page", "url": "https://world-snapshot.github.io/WSMs/" },
         { "label": "WSMs Code", "url": "https://github.com/World-Snapshot/WSMs" },
         { "label": "ControlWorld", "url": "https://github.com/World-Snapshot/ControlWorld" },
+        { "label": "1,000+ Task Demo List", "url": "https://world-snapshot.github.io/WSMs/?page=task_list.md" },
         { "label": "Document", "url": "https://world-snapshot.github.io/doc/index.html" },
         { "label": "Huggingface Model", "url": "https://huggingface.co/World-Snapshot/WSM_v1" },
+        { "label": "Datasets", "url": "https://huggingface.co/World-Snapshot/datasets" },
+        { "label": "Post-training Materials", "url": "https://huggingface.co/World-Snapshot/WSM_v1-Training-Resources" },
+        { "label": "Tutorial 1: Complete Introduction", "url": "https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_01_complete_introduction.md" },
+        { "label": "Tutorial 2: Visual Emergence and Visual Chains of Thought", "url": "https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_02_visual_emergence_and_visual_chains_of_thought.md" },
+        { "label": "PyPI", "url": "https://pypi.org/project/wsms/" },
+        { "label": "WSMPipeline", "url": "https://github.com/World-Snapshot/WSMs/blob/main/PYPI_README.md#python-inference" },
+        { "label": "Jupyter", "url": "https://github.com/World-Snapshot/WSMs/blob/main/src/examples/WSM_Quickstart.ipynb" },
         { "label": "Live Demo on HF Space", "url": "https://huggingface.co/spaces/FangSen9000/WSM-ControlWorld" },
         { "label": "Live Demo on HF ZeroGPU", "url": "https://huggingface.co/spaces/FangSen9000/WSM-ZeroGPU" },
-        { "label": "PyPI", "url": "https://github.com/World-Snapshot/WSMs#installation" },
-        { "label": "WSMPipeline", "url": "https://github.com/World-Snapshot/WSMs#inference" }
+        { "label": "Media Coverage 1", "url": "https://mp.weixin.qq.com/s/xIGVAzmYYJ5XPM1nLcSLEw", "logo": "logo/xinzhiyuan.jpg", "logoAlt": "AI Era" },
+        { "label": "Media Coverage 2", "url": "https://mp.weixin.qq.com/s/_bWhkcpGQlVXItUm-eBQKA", "logo": "logo/52cv-compact.png", "logoAlt": "52CV", "logoWhiteBackground": true }
       ],
       "highlight": {
         "icon": "♾️",
-        "text": "**Order-of-magnitude width + Concept breakthrough:** Propose [WSM](https://world-snapshot.github.io/WSMs/) and [Unified Law for Visual Tasks](https://github.com/World-Snapshot/Unified-Law-for-Visual-Tasks) (The Four Laws of Computer Vision), which unifies thousands of existing computer vision tasks, supports thousands of additional tasks beyond those currently defined, and can create over 40 million<fn>Assuming at least 80 visual modalities and allowing any modality at each of the four positions in a three-step task, the number of possible task combinations is 80⁴ = 40,960,000. Because the output of one task can become the input of another, longer task chains continue to expand this number.</fn> new computer vision tasks, with virtually unlimited room to grow<fn>Of course, these changes developed quietly like raindrops. LLM can do countless things, but no one has detailed its capabilities. The capabilities of WSM will not be divided either; it can perform all tasks related to vision and the world.</fn>."
+        "text": "**Order-of-magnitude width + Concept breakthrough:** Propose [WSM](https://world-snapshot.github.io/WSMs/) and [Unified Law for Visual Tasks](https://github.com/World-Snapshot/Unified-Law-for-Visual-Tasks) (The Four Laws of Computer Vision), which unifies thousands of existing computer vision tasks, supports <a href=\"https://world-snapshot.github.io/WSMs/?page=task_list.md\" data-render-markdown=\"false\">hundreds of additional tasks</a> beyond those currently defined, and can create over 40 million<fn>Assuming at least 80 modalities spanning language, vision, and world information, and allowing any modality at each of the four positions in a three-step conversion, the number of possible conversion combinations is 80⁴ = 40,960,000. Because the output of one conversion can become the input of another, longer conversion chains continue to expand this number.</fn> new possibilities for conversions spanning language, vision, and world information, with virtually unlimited room to grow<fn>Of course, these changes developed quietly like raindrops. LLM can do countless things, but no one has detailed its capabilities. The capabilities of WSM will not be divided either; it can perform all tasks related to vision and the world.</fn>."
       },
       "note": "My first child, it will be remembered by history.",
       "cover": {
