@@ -63,6 +63,7 @@
         { "label": "Post-training Materials", "url": "https://huggingface.co/World-Snapshot/WSM_v1-Training-Resources" },
         { "label": "Tutorial 1: Complete Introduction", "url": "https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_01_complete_introduction.md" },
         { "label": "Tutorial 2: Visual Emergence and Visual Chains of Thought", "url": "https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_02_visual_emergence_and_visual_chains_of_thought.md" },
+        { "label": "Tutorial 4: Predicting Modality-Expansion Training Outcomes Before Training", "url": "https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_04_predicting_expansion_training_before_training.md" },
         { "label": "PyPI", "url": "https://pypi.org/project/wsms/" },
         { "label": "WSMPipeline", "url": "https://github.com/World-Snapshot/WSMs/blob/main/PYPI_README.md#python-inference" },
         { "label": "Jupyter", "url": "https://github.com/World-Snapshot/WSMs/blob/main/src/examples/WSM_Quickstart.ipynb" },
