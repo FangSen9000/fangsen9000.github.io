@@ -287,6 +287,7 @@ As the largest field of AI, computer vision has the world's largest community of
   - Conference on Neural Information Processing Systems (NeurIPS [2024](https://neurips.cc/Conferences/2024), [2026](https://neurips.cc/Conferences/2026))
   - International Conference on Machine Learning (ICML [2024](https://icml.cc/Conferences/2024))
   - International Conference on Learning Representations (ICLR [2025](https://iclr.cc/Conferences/2025), [2027](https://iclr.cc/Conferences/2027))
+  - IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR [2027](https://cvpr.thecvf.com/Conferences/2027))
   - IEEE/CVF International Conference on Computer Vision (ICCV [2025](https://iccv.thecvf.com/Conferences/2025))
   - IEEE/CVF Winter Conference on Applications of Computer Vision (WACV [2026](https://wacv.thecvf.com/Conferences/2026))
   - ACM International Conference on Multimedia (ACM MM [2025](https://acmmm2025.org/)–[2026](https://2026.acmmm.org/))

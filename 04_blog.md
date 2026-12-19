@@ -24,7 +24,13 @@ For me, the most important thing at present is:
 
 </div>
 
-## My: General Posts
+## My Tutorials
+
+- <span class="bilingual-entry"><a class="bilingual-entry__pair" href="https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_01_complete_introduction.md" data-render-markdown="false"><span class="bilingual-entry__primary">WSM v1 Tutorial 1: Visual-Task Unification and World Snapshot Models</span><span class="bilingual-entry__translation" lang="zh">WSM v1 教程 1：视觉任务统一与世界快照模型</span></a><span class="bilingual-entry__separator" aria-hidden="true">—</span><a class="bilingual-entry__source" href="https://github.com/World-Snapshot"><img src="logo/WS.png" class="inline-logo" alt="World Snapshot"><span class="bilingual-entry__pair"><span class="bilingual-entry__primary">World Snapshot</span><span class="bilingual-entry__translation">WSM Organization</span></span></a></span>
+- <span class="bilingual-entry"><a class="bilingual-entry__pair" href="https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_02_visual_emergence_and_visual_chains_of_thought.md" data-render-markdown="false"><span class="bilingual-entry__primary">WSM v1 Tutorial 2: Visual Emergence and Visual Chains of Thought</span><span class="bilingual-entry__translation" lang="zh">WSM v1 教程 2：视觉涌现与视觉思维链</span></a><span class="bilingual-entry__separator" aria-hidden="true">—</span><a class="bilingual-entry__source" href="https://github.com/World-Snapshot"><img src="logo/WS.png" class="inline-logo" alt="World Snapshot"><span class="bilingual-entry__pair"><span class="bilingual-entry__primary">World Snapshot</span><span class="bilingual-entry__translation">WSM Organization</span></span></a></span>
+- <span class="bilingual-entry"><a class="bilingual-entry__pair" href="https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_04_predicting_expansion_training_before_training.md" data-render-markdown="false"><span class="bilingual-entry__primary">WSM v1 Tutorial 4: Predicting Modality-Expansion Training Outcomes Before Training</span><span class="bilingual-entry__translation" lang="zh">WSM v1 教程 4：在训练前预测模态扩展训练结果</span></a><span class="bilingual-entry__separator" aria-hidden="true">—</span><a class="bilingual-entry__source" href="https://github.com/World-Snapshot"><img src="logo/WS.png" class="inline-logo" alt="World Snapshot"><span class="bilingual-entry__pair"><span class="bilingual-entry__primary">World Snapshot</span><span class="bilingual-entry__translation">WSM Organization</span></span></a></span>
+
+## My General Posts
 
 <!--
 - [《Unified Law for Visual Tasks》](https://github.com/World-Snapshot/Unified-Law-for-Visual-Tasks): The Four Laws of Computer Vision. 
@@ -33,9 +39,7 @@ For me, the most important thing at present is:
 - Open Discussion: [《Answer questions from Computer Vision researchers》](https://github.com/orgs/World-Snapshot/discussions/1)
 -->
 
-- <a href="https://world-snapshot.github.io/doc/index.html?page=S1_preface/01_song.md" data-render-markdown="false">《The Song of Computer Vision (2024)》</a>: This is the content that emerged during my first epiphany. I roughly realized that we should train the world itself and redefine the definitions of all tasks. Then came a continuous 7-day or more headache and months of insomnia.
-
-## My: Latest Posts
+## My Thought Posts
 
 - <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/07_light.md" data-render-markdown="false">《Tensors are Basis of Light》</a>: RGB represents a kind of information that humans can comprehend, but it is not the most important. Apart from being directly understandable by humans, RGB is not particularly special in any other way.
 - <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/06_grandfather_paradox.md" data-render-markdown="false">《Pixel Grandfather Paradox》</a>: If our world is virtual, then it must exist within an ideal world model. We should start from the characteristics of the world and design a world snapshot model. For example, how light and Planck time exist within the WSM. This method has helped me a lot in designing the WSM.
@@ -45,7 +49,8 @@ For me, the most important thing at present is:
 - <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/01_best_paper.md" data-render-markdown="false">《Rethink Best Papers》</a>: The 5-year best papers in the past were all aimed at solving real problems. So we should also devote our time to addressing genuine issues.
 - <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/02_cv_rebirth.md" data-render-markdown="false">《Computer Vision's Rebirth》</a>: The truly serious issue in computer vision is how to train the world itself. Once this problem is solved, unifying, expanding and surpassing the field of computer vision will be a piece of cake.
 - <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/00_world_model.md" data-render-markdown="false">《Discuss Real World Models》</a>: (1) <a href="https://world-snapshot.github.io/doc/index.html?page=S5_blogs/00_world_model.md#definition" data-render-markdown="false">9-point definitions</a>; <!-- (2) <a href="https://world-snapshot.github.io/doc/index.html?page=S3_get_start/01_wave_gen.md" data-render-markdown="false">Wave Generative method</a> (abbreviated as [WaveGen](https://github.com/World-Snapshot/WaveGen), 12 advanced features); --> (2) <a href="https://world-snapshot.github.io/doc/index.html?page=S2_standard/01_overview.md" data-render-markdown="false">World Snapshot methodology</a>: <a href="https://world-snapshot.github.io/doc/index.html?page=S2_standard/01_overview.md#supplement" data-render-markdown="false">"Encoding all information onto boundaries + Conformal symmetry"</a>; (3) [Unified Law for Visual Tasks](https://github.com/World-Snapshot/Unified-Law-for-Visual-Tasks)
+- <a href="https://world-snapshot.github.io/doc/index.html?page=S1_preface/01_song.md" data-render-markdown="false">《The Song of Computer Vision (2024)》</a>: This is the content that emerged during my first epiphany. I roughly realized that we should train the world itself and redefine the definitions of all tasks. Then came a continuous 7-day or more headache and months of insomnia.
 
-## My: Tech Articles
+## My Previous Tech Articles
 
 You can get my SWE tech post articles in my blog 📝 [Sen's CSDN blog](https://blog.csdn.net/m0_50854494?type=blog).
