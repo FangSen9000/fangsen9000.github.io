@@ -5,6 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sen Fang: Computer Vision Scientist">
     <title>Sen Fang: Computer Vision Scientist</title>
+    <script>
+        (() => {
+            const storageKey = 'visitor-map-hide-from-recent';
+            try {
+                const url = new URL(window.location.href);
+                const command = url.searchParams.get('visitor-map');
+                if (command !== 'private' && command !== 'public') return;
+                if (command === 'private') localStorage.setItem(storageKey, 'true');
+                else localStorage.removeItem(storageKey);
+                url.searchParams.delete('visitor-map');
+                window.history.replaceState(
+                    window.history.state,
+                    '',
+                    `${url.pathname}${url.search}${url.hash}`
+                );
+            } catch (_) {}
+        })();
+    </script>
     <script src="./static/vendor/markdown-it.min.js"></script>
     <script defer src="./static/js/text-wall.js"></script>
     <script defer src="./static/js/publications.js"></script>
