@@ -1,0 +1,194 @@
+.travel-intro {
+    max-width: 760px;
+    margin: -0.2rem 0 2.5rem;
+    color: #61656b;
+}
+
+.travel-loading {
+    color: #777c83;
+}
+
+.travel-event {
+    margin: 0 0 4.2rem;
+}
+
+.travel-event-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 1.15rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid #dfe3e7;
+}
+
+.travel-event-header h2 {
+    margin: 0;
+    font-size: 1.45rem;
+    line-height: 1.2;
+}
+
+.travel-event-header time {
+    margin: 0;
+    color: #737980;
+    font-size: 0.88rem;
+}
+
+.travel-album-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 1.45rem 0 0.65rem;
+}
+
+.travel-album-header h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 650;
+}
+
+.travel-album-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    min-width: 0;
+}
+
+.travel-album-map {
+    color: #6c7680 !important;
+    font: 500 0.72rem/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    text-decoration: none !important;
+}
+
+.travel-album-map:hover,
+.travel-album-map:focus-visible {
+    color: #245f9e !important;
+    text-decoration: underline !important;
+}
+
+.travel-album-header time {
+    color: #858a90;
+    font-size: 0.76rem;
+    white-space: nowrap;
+}
+
+.travel-event-header time {
+    flex: none;
+    white-space: nowrap;
+}
+
+.travel-photo-grid {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 0 0.7rem;
+    scroll-snap-type: x proximity;
+    scrollbar-color: #aab1b8 #edf0f2;
+    scrollbar-width: thin;
+}
+
+.travel-photo-grid::-webkit-scrollbar { height: 8px; }
+.travel-photo-grid::-webkit-scrollbar-track { background: #edf0f2; border-radius: 999px; }
+.travel-photo-grid::-webkit-scrollbar-thumb { background: #aab1b8; border-radius: 999px; }
+.travel-photo-grid::-webkit-scrollbar-thumb:hover { background: #8f979f; }
+
+.travel-photo {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    flex: 0 0 auto !important;
+    width: max-content;
+    margin: 0;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 3px;
+    background: transparent;
+    color: inherit;
+    cursor: zoom-in;
+    height: 220px !important;
+    scroll-snap-align: start;
+}
+
+.travel-photo img {
+    display: block;
+    width: auto !important;
+    max-width: none !important;
+    height: 100% !important;
+    margin: 0 !important;
+    object-fit: contain;
+    transition: transform 180ms ease, filter 180ms ease;
+}
+
+.travel-photo:hover img,
+.travel-photo:focus-visible img {
+    transform: scale(1.012);
+    filter: brightness(1.025);
+}
+
+.travel-lightbox[hidden] { display: none; }
+
+.travel-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr) 3.5rem;
+    align-items: center;
+    padding: 2rem;
+    background: rgba(8, 10, 13, 0.94);
+}
+
+.travel-lightbox figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    height: calc(100vh - 4rem);
+    margin: 0;
+}
+
+.travel-lightbox img {
+    max-width: 100%;
+    max-height: calc(100% - 2rem);
+    object-fit: contain;
+}
+
+.travel-lightbox figcaption {
+    margin-top: 0.65rem;
+    color: #d8dce1;
+    font: 400 0.82rem/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    text-align: center;
+}
+
+.travel-lightbox button {
+    border: 0;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+}
+
+.travel-lightbox-close {
+    position: absolute;
+    top: 0.8rem;
+    right: 1rem;
+    font-size: 2rem;
+}
+
+.travel-lightbox-nav {
+    font-size: 3rem;
+    opacity: 0.78;
+}
+
+.travel-lightbox-nav:hover { opacity: 1; }
+.travel-lightbox-open { overflow: hidden; }
+
+@media (max-width: 760px) {
+    .travel-photo { height: 160px !important; }
+    .travel-event { margin-bottom: 3rem; }
+    .travel-event-header { align-items: start; flex-direction: column; gap: 0.2rem; }
+    .travel-lightbox { grid-template-columns: 2rem minmax(0, 1fr) 2rem; padding: 1rem 0.35rem; }
+}

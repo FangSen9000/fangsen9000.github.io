@@ -1,0 +1,1566 @@
+﻿{
+    "generatedAt":  "2026-12-19T20:31:09.7318909Z",
+    "cities":  [
+                   {
+                       "id":  "atlanta",
+                       "city":  "Atlanta",
+                       "region":  "Georgia",
+                       "startDate":  "2026-12-09",
+                       "endDate":  "2026-12-12",
+                       "albums":  [
+                                      {
+                                          "id":  "neurips-2026-atlanta-NeurIPS-2026",
+                                          "cityId":  "atlanta",
+                                          "city":  "Atlanta",
+                                          "region":  "Georgia",
+                                          "title":  "NeurIPS 2026",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20World%20Congress%20Center%2C%20285%20Andrew%20Young%20International%20Blvd%20NW%2C%20Atlanta%2C%20GA%2030313",
+                                          "startDate":  "2026-12-09",
+                                          "endDate":  "2026-12-12",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/001-9fb3338b.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-12T14:55:19",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.9676889%2C-84.3812917"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/002-f7c05834.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-12T14:55:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.9689333%2C-84.3803111"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/003-47f3b79b.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-12T15:14:34",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.96195%2C-84.3792944"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/004-164fd697.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-12T16:30:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.9635667%2C-84.3627111"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/005-a21ec359.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-12T19:46:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.6407778%2C-84.4448778"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/021-f5230f10.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T11:46:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7678667%2C-84.3958611"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/022-8ecd11b1.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-10T12:36:37",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7598556%2C-84.4020639"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/023-7b8b8d6e.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-10T11:36:12",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7611611%2C-84.4019222"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/024-56b59920.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-09T21:28:37",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7743944%2C-84.3957028"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/025-2eed03b8.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-09T21:30:07",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7742528%2C-84.3952611"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/026-33d6a368.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-09T20:05:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7859%2C-84.4009639"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/027-b354a552.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-09T21:13:38",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=33.7794472%2C-84.3977861"
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "neurips-2026-atlanta-World-of-Coca-Cola",
+                                          "cityId":  "atlanta",
+                                          "city":  "Atlanta",
+                                          "region":  "Georgia",
+                                          "title":  "World of Coca-Cola",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=World%20of%20Coca-Cola%2C%20121%20Baker%20Street%20NW%2C%20Atlanta%2C%20GA%2030313",
+                                          "startDate":  "2026-12-11",
+                                          "endDate":  "2026-12-11",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/006-c019daaf.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T15:51:11",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=World%20of%20Coca-Cola"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/007-6910c359.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T15:53:42",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=World%20of%20Coca-Cola"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/008-81668a44.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T16:05:03",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=World%20of%20Coca-Cola"
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "neurips-2026-atlanta-Georgia-Aquarium",
+                                          "cityId":  "atlanta",
+                                          "city":  "Atlanta",
+                                          "region":  "Georgia",
+                                          "title":  "Georgia Aquarium",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium%2C%20225%20Baker%20Street%20NW%2C%20Atlanta%2C%20GA%2030313",
+                                          "startDate":  "2026-12-11",
+                                          "endDate":  "2026-12-11",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/009-9d0c175d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T11:59:18",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/010-6da1b05e.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:07:35",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/011-5f7f1fd4.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:11:15",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/012-7f6f88b3.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:21:54",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/013-43ea946c.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:24:52",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/014-27d2cbc5.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:31:14",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/015-ed572184.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:34:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/016-d917c434.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:54:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/017-3c0ea391.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T12:52:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/018-eb073645.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T13:31:38",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/019-05a7faeb.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T13:06:52",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/neurips-2026-atlanta/020-10ae40ca.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-12-11T13:02:49",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Georgia%20Aquarium"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "east-rutherford",
+                       "city":  "East Rutherford",
+                       "region":  "New Jersey",
+                       "startDate":  "2026-08-02",
+                       "endDate":  "2026-08-02",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20260802-BTS-Concert-MetLife-Stadium",
+                                          "cityId":  "east-rutherford",
+                                          "city":  "East Rutherford",
+                                          "region":  "New Jersey",
+                                          "title":  "BTS Concert - MetLife Stadium",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=MetLife%20Stadium%2C%201%20MetLife%20Stadium%20Drive%2C%20East%20Rutherford%2C%20NJ%2007073",
+                                          "startDate":  "2026-08-02",
+                                          "endDate":  "2026-08-02",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20260802/001-1ff3ae06.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-08-02T22:10:05",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.8145361%2C-74.0745361"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20260802/002-8e5608b3.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-08-02T22:06:59",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.8145583%2C-74.0748361"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20260802/003-9e561422.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-08-02T21:57:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.8146028%2C-74.0748389"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20260802/004-a71a8a89.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-08-02T22:01:24",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.8146028%2C-74.0748389"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "san-diego",
+                       "city":  "San Diego",
+                       "region":  "California",
+                       "startDate":  "2026-07-05",
+                       "endDate":  "2026-07-07",
+                       "albums":  [
+                                      {
+                                          "id":  "acl-2026-san-diego-ACL-2026",
+                                          "cityId":  "san-diego",
+                                          "city":  "San Diego",
+                                          "region":  "California",
+                                          "title":  "ACL 2026",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Manchester%20Grand%20Hyatt%20San%20Diego%2C%201%20Market%20Place%2C%20San%20Diego%2C%20CA%2092101",
+                                          "startDate":  "2026-07-05",
+                                          "endDate":  "2026-07-07",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/001-bacf8c43.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T17:30:55",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7819136%2C-117.2542005"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/002-1be575ab.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T17:53:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7336641%2C-117.2564546"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/003-8407d19a.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T17:54:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7331868%2C-117.2565382"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/004-b493184c.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T18:02:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7251743%2C-117.2574746"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/005-aa1a4942.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T18:21:43",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7213826%2C-117.2409722"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/006-9d8e2918.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T18:21:44",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7213826%2C-117.2409722"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/007-35a5c5c6.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-07T18:21:48",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7213826%2C-117.2409722"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/008-0051336b.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-07-06T08:46:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7095257%2C-117.1675415"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/009-d0151045.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T18:01:29",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.8659803%2C-117.2540556"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/010-d4e0e00b.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T20:10:46",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7200523%2C-117.171109"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/011-e8678b84.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T20:10:54",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7200523%2C-117.171109"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/012-32614f18.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T15:39:09",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7941835%2C-117.2558932"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/013-eb1ca7d0.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T14:09:44",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7198223%2C-117.1734204"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/014-6799f6a5.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T15:15:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7964584%2C-117.2566825"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/015-e5d62b10.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T15:15:24",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7965664%2C-117.2567082"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/acl-2026-san-diego/016-0de92801.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-07-05T13:45:17",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=32.7196043%2C-117.1730639"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "denver",
+                       "city":  "Denver \u0026 Morrison",
+                       "region":  "Colorado",
+                       "startDate":  "2026-06-02",
+                       "endDate":  "2026-06-05",
+                       "albums":  [
+                                      {
+                                          "id":  "cvpr-2026-denver-CVPR-2026",
+                                          "cityId":  "denver",
+                                          "city":  "Denver \u0026 Morrison",
+                                          "region":  "Colorado",
+                                          "title":  "CVPR 2026",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Colorado%20Convention%20Center%2C%20700%2014th%20Street%2C%20Denver%2C%20CO%2080202",
+                                          "startDate":  "2026-06-02",
+                                          "endDate":  "2026-06-05",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/001-97f6fb35.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T20:05:41",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7553531%2C-105.0160916"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/002-95f661bd.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T20:05:52",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7553334%2C-105.0161945"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/018-c02c9366.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T13:53:23",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.726786%2C-105.1225848"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/019-05d7d593.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T14:02:40",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.5957543%2C-105.1710365"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/020-af3325e8.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T15:33:34",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.5957543%2C-105.1710365"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/021-b50a523e.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T15:35:58",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.6705441%2C-105.1849285"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/022-e80ad570.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T11:29:03",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7433669%2C-104.9953903"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/023-14f68cd1.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T11:29:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7432215%2C-104.9955345"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/024-f430402c.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T11:38:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7420527%2C-104.9964189"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/025-783b0942.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T11:33:16",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7434746%2C-104.9960246"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/026-585fd807.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T19:55:52",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7582202%2C-105.015523"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/027-c0c5e85b.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T20:20:12",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7582335%2C-105.0155765"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/028-7f54054d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T19:09:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.75611%2C-105.0161923"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/029-eec895cc.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T13:20:51",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7428817%2C-104.9953755"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/030-7043a27d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T11:49:17",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7417488%2C-104.9968014"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/031-ef1c83e8.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T11:03:56",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7422193%2C-104.9970394"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/032-b7d0dd16.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-04T11:04:04",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7422193%2C-104.9970394"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/033-6b91356a.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-03T13:56:20",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7423174%2C-104.996148"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/034-f9b750ff.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-03T13:58:46",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7423174%2C-104.996148"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/035-2de867bb.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-02T19:41:36",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7580172%2C-105.0169806"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/036-1b5d4d2e.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-02T19:40:53",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=39.7583538%2C-105.0167899"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/037-fe36d26c.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-02T19:13:47",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/038-981c4674.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-02T19:37:42",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "cvpr-2026-denver-Morrison-Natural-History-Museum",
+                                          "cityId":  "denver",
+                                          "city":  "Denver \u0026 Morrison",
+                                          "region":  "Colorado",
+                                          "title":  "Morrison Natural History Museum",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum%2C%20501%20Colorado%20Highway%208%2C%20Morrison%2C%20CO%2080465",
+                                          "startDate":  "2026-06-05",
+                                          "endDate":  "2026-06-05",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/003-be336124.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T16:48:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/004-585a6448.jpg",
+                                                             "width":  1400,
+                                                             "height":  1052,
+                                                             "date":  "2026-06-05T16:59:54",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/005-0ccefd83.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T17:07:01",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/006-7c6ae071.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T16:35:48",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/007-d1d89800.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T16:37:40",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/008-bd293572.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T16:26:38",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/009-07c2b611.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T16:33:03",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Morrison%20Natural%20History%20Museum"
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "cvpr-2026-denver-Red-Rocks-Park-Amphitheatre",
+                                          "cityId":  "denver",
+                                          "city":  "Denver \u0026 Morrison",
+                                          "region":  "Colorado",
+                                          "title":  "Red Rocks Park \u0026 Amphitheatre",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre%2C%2018300%20West%20Alameda%20Parkway%2C%20Morrison%2C%20CO%2080465",
+                                          "startDate":  "2026-06-05",
+                                          "endDate":  "2026-06-05",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/010-275d917a.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T14:40:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/011-cedc4146.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T14:35:33",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/012-f06375a0.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2026-06-05T14:35:01",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/013-58b1ec12.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T15:17:32",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/014-3d993641.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T15:36:14",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/015-a8fd73c6.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T14:34:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/016-a890dae6.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T14:08:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/cvpr-2026-denver/017-15b1fac2.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2026-06-05T15:37:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=Red%20Rocks%20Park%20and%20Amphitheatre"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "honolulu",
+                       "city":  "Honolulu",
+                       "region":  "Hawaii",
+                       "startDate":  "2025-10-19",
+                       "endDate":  "2025-10-23",
+                       "albums":  [
+                                      {
+                                          "id":  "iccv-2025-honolulu-ICCV-2025",
+                                          "cityId":  "honolulu",
+                                          "city":  "Honolulu",
+                                          "region":  "Hawaii",
+                                          "title":  "ICCV 2025",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Hawaii%20Convention%20Center%2C%201801%20Kalakaua%20Avenue%2C%20Honolulu%2C%20HI%2096815",
+                                          "startDate":  "2025-10-19",
+                                          "endDate":  "2025-10-23",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/001-13c518d6.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-23T15:53:00",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/002-52ef1824.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-23T11:25:04",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3259625%2C-157.9596287"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/003-a8e17e9e.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-23T11:25:35",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.326218%2C-157.9614917"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/004-0b3b69f8.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-22T17:05:48",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2922954%2C-157.8189607"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/005-d321c191.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-22T17:40:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3910618%2C-157.9691542"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/006-de721d88.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-22T18:43:08",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3356421%2C-158.0877571"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/007-6b6e5817.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-22T20:16:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.33592%2C-158.088245"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/008-403671f0.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-22T19:24:38",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3356866%2C-158.0877425"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/009-d9d7e322.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:39:42",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2735482%2C-157.8193442"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/010-f2924371.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:39:40",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2735482%2C-157.8193442"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/011-e8ae1018.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:29:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.265951%2C-157.7975516"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/012-083fdbac.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:31:26",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2560612%2C-157.8095589"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/013-5bcd6eb4.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:20:33",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2815229%2C-157.7394305"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/014-a85d605d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:29:46",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2837969%2C-157.806866"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/015-79a508c4.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-21T11:07:31",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/016-601a0487.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T17:14:13",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.408948%2C-157.7687271"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/017-8441aba2.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T17:15:32",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.4111367%2C-157.7748835"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/018-afb10f25.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T17:15:55",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.4108169%2C-157.7776375"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/019-69ddeaba.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T16:13:46",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3687708%2C-157.7385147"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/020-ee21942f.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T16:17:31",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3831389%2C-157.7303035"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/021-ce28e769.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T16:17:19",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3831389%2C-157.7303035"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/022-6b37d667.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T15:43:08",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2821654%2C-157.6767512"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/023-c8a3f7f4.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T15:43:10",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2836588%2C-157.6760956"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/024-b76f6efe.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T15:44:13",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2857615%2C-157.6734877"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/025-5c850bbe.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T14:48:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2906316%2C-157.8354697"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/026-84a3eb00.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T14:33:07",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2903802%2C-157.8370104"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/027-8424baf1.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T15:04:55",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2826751%2C-157.8270383"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/028-11edf42a.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2025-10-20T15:24:46",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2823635%2C-157.7132583"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/029-926d6a7d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T15:27:07",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2848196%2C-157.7059486"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/030-c018025c.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T10:05:08",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2900311%2C-157.8367961"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/031-9209fec3.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-20T10:21:26",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2903228%2C-157.8366154"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/032-cabf554f.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2025-10-19T18:29:37",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2767722%2C-157.8279698"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/033-54f004fb.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T18:36:28",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2761201%2C-157.8262658"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/034-ac8a73c8.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2025-10-19T18:29:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.2767722%2C-157.8279698"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/035-0efe4450.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:55:16",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.303157%2C-157.843398"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/036-5a7196f1.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:18:54",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3679806%2C-157.9392357"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/037-75699f85.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:06:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3687872%2C-157.9393723"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/038-3ae11481.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:07:51",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3687635%2C-157.939375"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/039-e8acafec.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:02:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3687349%2C-157.9392307"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/040-1325e69f.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T15:04:12",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3687884%2C-157.9392465"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/041-181e59b5.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T14:59:30",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3684038%2C-157.9384098"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/042-b9cf3586.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T14:48:14",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=21.3686204%2C-157.9385035"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/iccv-2025-honolulu/043-aacd856f.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-10-19T00:29:53",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "san-francisco-bay-area",
+                       "city":  "San Francisco Bay Area",
+                       "region":  "California",
+                       "startDate":  "2025-05-11",
+                       "endDate":  "2025-07-20",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20250720-Stanford-University",
+                                          "cityId":  "san-francisco-bay-area",
+                                          "city":  "San Francisco Bay Area",
+                                          "region":  "California",
+                                          "title":  "Stanford University",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Stanford%20University%2C%20450%20Jane%20Stanford%20Way%2C%20Stanford%2C%20CA%2094305",
+                                          "startDate":  "2025-07-20",
+                                          "endDate":  "2025-07-20",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250720/001-67716d7b.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-07-20T16:23:43",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.4269249%2C-122.1692182"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250720/002-ad6b4395.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-07-20T16:50:20",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.4361014%2C-122.1709392"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250720/003-c9a3a9a8.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-07-20T10:19:53",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.443952%2C-122.1649745"
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "discovery-20250511-San-Francisco-Berkeley",
+                                          "cityId":  "san-francisco-bay-area",
+                                          "city":  "San Francisco Bay Area",
+                                          "region":  "California",
+                                          "title":  "San Francisco \u0026 Berkeley",
+                                          "map":  null,
+                                          "startDate":  "2025-05-11",
+                                          "endDate":  "2025-05-11",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/001-9a6b1ef7.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T12:27:05",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.7906155%2C-122.4054249"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/002-67a5bb43.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T12:30:47",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.7915648%2C-122.4056781"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/003-0b07c32f.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T12:45:53",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.7961501%2C-122.4066669"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/004-a04214f2.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2025-05-11T15:09:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.8148736%2C-122.4762674"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/005-1f0d4ef4.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T15:15:18",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.7844195%2C-122.4912425"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/006-3e5dcf3d.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T10:21:14",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/007-98a48298.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T10:44:09",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/008-6940ec4c.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T10:07:32",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.8697068%2C-122.2594184"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/009-e0f6c684.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T08:11:34",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=37.7807667%2C-122.4600007"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20250511/010-ddcf3af3.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2025-05-11T10:18:41",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "princeton",
+                       "city":  "Princeton",
+                       "region":  "New Jersey",
+                       "startDate":  "2024-12-26",
+                       "endDate":  "2024-12-26",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20241226-Winter-in-Princeton",
+                                          "cityId":  "princeton",
+                                          "city":  "Princeton",
+                                          "region":  "New Jersey",
+                                          "title":  "Winter in Princeton",
+                                          "map":  null,
+                                          "startDate":  "2024-12-26",
+                                          "endDate":  "2024-12-26",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241226/001-96709200.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-12-26T22:22:09",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.3496059%2C-74.6595966"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241226/002-8a7b22b2.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-12-26T16:59:01",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.3488276%2C-74.6570442"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241226/003-12885c63.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2024-12-26T17:01:22",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.3489029%2C-74.6568294"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241226/004-e61cff63.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-12-26T17:03:15",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.348741%2C-74.6579382"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "new-york-city",
+                       "city":  "New York City",
+                       "region":  "New York",
+                       "startDate":  "2024-10-06",
+                       "endDate":  "2024-10-17",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20241017-New-York-Comic-Con",
+                                          "cityId":  "new-york-city",
+                                          "city":  "New York City",
+                                          "region":  "New York",
+                                          "title":  "New York Comic Con",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Jacob%20K.%20Javits%20Convention%20Center%2C%20429%2011th%20Avenue%2C%20New%20York%2C%20NY%2010001",
+                                          "startDate":  "2024-10-17",
+                                          "endDate":  "2024-10-17",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241017/001-5cf89388.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-17T15:28:52",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.761897%2C-74.0015509"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241017/002-a11a5bcf.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-17T14:48:02",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241017/003-e3d81610.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-17T13:56:02",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7574184%2C-74.0004491"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241017/004-e85a5add.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-17T11:23:19",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "discovery-20241006-Around-the-City",
+                                          "cityId":  "new-york-city",
+                                          "city":  "New York City",
+                                          "region":  "New York",
+                                          "title":  "Around the City",
+                                          "map":  null,
+                                          "startDate":  "2024-10-06",
+                                          "endDate":  "2024-10-06",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/001-bb19e3cf.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T20:01:54",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7736367%2C-73.9844689"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/002-0bc8cab6.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T20:05:45",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.773629%2C-73.9844503"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/003-a91989e5.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T20:06:43",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7562188%2C-73.9869127"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/004-932494ee.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T20:06:19",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7570565%2C-73.9853529"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/005-0f5c04b7.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T16:57:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7729691%2C-73.9823066"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/006-187c0051.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T12:14:43",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7099878%2C-73.9994961"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/007-eeb74f08.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T12:05:55",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7127153%2C-74.0038581"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/008-3d21aed4.jpg",
+                                                             "width":  1400,
+                                                             "height":  1052,
+                                                             "date":  "2024-10-06T12:42:09",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7094326%2C-73.9965682"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/009-874b7132.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T11:51:20",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7050768%2C-74.0134132"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/010-fb78f55b.jpg",
+                                                             "width":  1052,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T11:22:57",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7018904%2C-74.0094582"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20241006/011-64df4d01.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-10-06T11:22:21",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7030845%2C-74.0100141"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "new-york",
+                       "city":  "New York",
+                       "region":  "New York",
+                       "startDate":  "2024-09-18",
+                       "endDate":  "2024-09-18",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20240918--G-I-DLE-Concert-UBS-Arena",
+                                          "cityId":  "new-york",
+                                          "city":  "New York",
+                                          "region":  "New York",
+                                          "title":  "(G)I-DLE Concert - UBS Arena",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=UBS%20Arena%2C%202400%20Hempstead%20Turnpike%2C%20Elmont%2C%20NY%2011003",
+                                          "startDate":  "2024-09-18",
+                                          "endDate":  "2024-09-18",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240918/001-14a7cb91.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-09-18T21:15:45",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7115437%2C-73.7261201"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240918/002-934c4237.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-09-18T19:51:28",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7115166%2C-73.7261237"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240918/003-fe123aa9.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-09-18T19:40:35",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.711491%2C-73.7261028"
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240918/004-decbd474.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-09-18T21:27:49",
+                                                             "map":  "https://www.google.com/maps/search/?api=1\u0026query=40.7115516%2C-73.7260856"
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "new-brunswick",
+                       "city":  "New Brunswick",
+                       "region":  "New Jersey",
+                       "startDate":  "2024-08-13",
+                       "endDate":  "2024-08-13",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20240813-Along-the-Raritan-River",
+                                          "cityId":  "new-brunswick",
+                                          "city":  "New Brunswick",
+                                          "region":  "New Jersey",
+                                          "title":  "Along the Raritan River",
+                                          "map":  "https://www.google.com/maps/search/?api=1\u0026query=Along%20the%20Raritan%20River%2C%20New%20Brunswick%2C%20New%20Jersey",
+                                          "startDate":  "2024-08-13",
+                                          "endDate":  "2024-08-13",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240813/001-d446f6f5.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-08-13T19:21:21",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240813/002-e900b7ca.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-08-13T19:19:48",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240813/003-90c90a7f.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-08-13T18:21:01",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240813/004-e617e9bf.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-08-13T11:57:23",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240813/005-3a5330e7.jpg",
+                                                             "width":  1050,
+                                                             "height":  1400,
+                                                             "date":  "2024-08-13T18:39:45",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "cinema-2024",
+                       "city":  "Cinema",
+                       "region":  "Summer 2024",
+                       "startDate":  "2024-06-29",
+                       "endDate":  "2024-07-30",
+                       "albums":  [
+                                      {
+                                          "id":  "discovery-20240730-Deadpool-Wolverine",
+                                          "cityId":  "cinema-2024",
+                                          "city":  "Cinema",
+                                          "region":  "Summer 2024",
+                                          "title":  "Deadpool \u0026 Wolverine",
+                                          "map":  null,
+                                          "startDate":  "2024-07-30",
+                                          "endDate":  "2024-07-30",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240730/001-16c4d683.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-07-30T17:02:23",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240730/002-f28495ee.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-07-30T17:04:29",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240730/003-506bdeff.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-07-30T17:25:25",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240730/004-ac7351c1.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-07-30T17:38:02",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240730/005-e109788f.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-07-30T16:11:18",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      },
+                                      {
+                                          "id":  "discovery-20240629-Moments-We-Shared",
+                                          "cityId":  "cinema-2024",
+                                          "city":  "Cinema",
+                                          "region":  "Summer 2024",
+                                          "title":  "Moments We Shared",
+                                          "map":  null,
+                                          "startDate":  "2024-06-29",
+                                          "endDate":  "2024-06-29",
+                                          "photos":  [
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240629/001-81d19880.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-06-29T16:38:21",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240629/002-c8ed6dbe.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-06-29T16:50:20",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240629/003-6098c2d4.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-06-29T17:21:52",
+                                                             "map":  null
+                                                         },
+                                                         {
+                                                             "src":  "./static/travel/discovery-20240629/004-ba37f3d9.jpg",
+                                                             "width":  1400,
+                                                             "height":  1050,
+                                                             "date":  "2024-06-29T17:21:54",
+                                                             "map":  null
+                                                         }
+                                                     ]
+                                      }
+                                  ]
+                   }
+               ]
+}
