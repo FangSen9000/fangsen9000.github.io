@@ -17,6 +17,10 @@ Visitor history is cumulative from the day the Worker is deployed:
 - `recent_visits` stores the chronological public activity stream. The public
   API returns visits from the rolling last 30 days in newest-first order, while
   older rows remain available for private exports.
+- Migration `0004` provides a one-time bridge for pre-stream history by copying
+  the available daily/location aggregates into the recent stream. These legacy
+  rows retain day-level precision and are not treated as identifiable owner
+  visits. New visits continue to be recorded automatically with timestamps.
 - `visitor_days` only prevents one anonymous browser from being counted more
   than once per day. These anonymous hashes contain no location or visit count
   and are removed after eight days. Removing them does not remove or change any

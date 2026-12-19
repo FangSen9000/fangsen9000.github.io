@@ -347,4 +347,4 @@ As the largest field of AI, computer vision has the world's largest community of
     <div data-visitor-location-list></div>
   </div>
 </div>
-<script data-lazy-src="./static/js/visitor-map.js?v=20261219b"></script>
+<script data-lazy-src="./static/js/visitor-map.js?v=20261219c"></script>

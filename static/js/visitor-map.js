@@ -154,6 +154,17 @@
         });
     }
 
+    function visitTimeLabel(point) {
+        const timestamp = Date.parse(point.visitedAt || '');
+        if (!Number.isFinite(timestamp)) return '';
+        if (point.visitPrecision === 'day') {
+            return new Date(timestamp).toLocaleDateString('en-US', {
+                year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC'
+            });
+        }
+        return relativeVisitTime(point.visitedAt);
+    }
+
     function renderLocations(widget) {
         const list = widget.querySelector('[data-visitor-location-list]');
         list.replaceChildren();
@@ -174,7 +185,7 @@
             location.textContent = placeName(point) || 'Approximate location';
             const count = document.createElement('span');
             count.className = 'visitor-map-location-count';
-            const time = relativeVisitTime(point.visitedAt);
+            const time = visitTimeLabel(point);
             const amount = Number(point.visits || 1);
             count.textContent = amount > 1 ? `${amount} visits · ${time}` : time;
             row.append(location, count);

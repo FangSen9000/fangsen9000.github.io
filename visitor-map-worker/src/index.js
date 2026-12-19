@@ -294,7 +294,11 @@ async function getStats(env) {
             LIMIT 1000
         `),
         env.DB.prepare(`
-            SELECT country_code, region, city, latitude, longitude, visits, visited_at
+            SELECT country_code, region, city, latitude, longitude, visits, visited_at,
+                   CASE
+                       WHEN visitor_hash LIKE 'legacy:%' THEN 'day'
+                       ELSE 'time'
+                   END AS visit_precision
             FROM recent_visits
             WHERE visited_at >= datetime('now', '-30 days')
             ORDER BY visited_at DESC, id DESC
@@ -321,7 +325,8 @@ async function getStats(env) {
             latitude: Number(row.latitude),
             longitude: Number(row.longitude),
             visits: Number(row.visits || 1),
-            visitedAt: row.visited_at
+            visitedAt: row.visited_at,
+            visitPrecision: row.visit_precision
         }))
     };
 }
