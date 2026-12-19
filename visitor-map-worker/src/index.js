@@ -280,7 +280,7 @@ function isLikelyBot(request) {
 }
 
 async function getStats(env) {
-    const [totals, locations] = await env.DB.batch([
+    const [totals, locations, recentVisits] = await env.DB.batch([
         env.DB.prepare(`
             SELECT
                 COALESCE(SUM(visits), 0) AS total_visits,
@@ -291,6 +291,13 @@ async function getStats(env) {
             SELECT country_code, region, city, latitude, longitude, visits, last_seen
             FROM locations
             ORDER BY last_seen DESC
+            LIMIT 1000
+        `),
+        env.DB.prepare(`
+            SELECT country_code, region, city, latitude, longitude, visits, visited_at
+            FROM recent_visits
+            WHERE visited_at >= datetime('now', '-30 days')
+            ORDER BY visited_at DESC, id DESC
             LIMIT 1000
         `)
     ]);
@@ -306,6 +313,15 @@ async function getStats(env) {
             longitude: Number(row.longitude),
             visits: Number(row.visits),
             lastSeen: row.last_seen
+        })),
+        recentVisits: recentVisits.results.map(row => ({
+            countryCode: row.country_code,
+            region: row.region,
+            city: row.city,
+            latitude: Number(row.latitude),
+            longitude: Number(row.longitude),
+            visits: Number(row.visits || 1),
+            visitedAt: row.visited_at
         }))
     };
 }
@@ -335,6 +351,8 @@ async function recordVisit(request, env) {
     const now = new Date();
     const day = now.toISOString().slice(0, 10);
     const timestamp = now.toISOString();
+    const excludeFromRecent = body.excludeFromRecent === true;
+    const stableVisitorHash = await sha256(`${env.HASH_SALT}:visitor:${anonymousId}`);
     const visitorHash = await sha256(`${env.HASH_SALT}:${day}:${anonymousId}`);
     const inserted = await env.DB.prepare(`
         INSERT OR IGNORE INTO visitor_days (day, visitor_hash, created_at)
@@ -350,7 +368,7 @@ async function recordVisit(request, env) {
         const longitude = roundedCoordinate(cf.longitude);
         const locationKey = await sha256(`${countryCode}|${region}|${city}|${latitude}|${longitude}`);
 
-        await env.DB.batch([
+        const statements = [
             env.DB.prepare(`
                 INSERT INTO locations (
                     location_key, country_code, region, city, latitude, longitude,
@@ -365,7 +383,23 @@ async function recordVisit(request, env) {
                 VALUES (?, ?, 1)
                 ON CONFLICT(day, location_key) DO UPDATE SET visits = visits + 1
             `).bind(day, locationKey)
-        ]);
+        ];
+        if (!excludeFromRecent) {
+            statements.push(env.DB.prepare(`
+                INSERT INTO recent_visits (
+                    visited_at, visitor_hash, location_key, country_code, region, city,
+                    latitude, longitude, visits
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1)
+            `).bind(timestamp, stableVisitorHash, locationKey, countryCode, region, city, latitude, longitude));
+        }
+        await env.DB.batch(statements);
+    }
+
+    if (excludeFromRecent) {
+        await env.DB.prepare(`
+            DELETE FROM recent_visits
+            WHERE visitor_hash = ?
+        `).bind(stableVisitorHash).run();
     }
 
     return json(request, env, await getStats(env), 200, { 'Cache-Control': 'no-store' });
@@ -376,16 +410,23 @@ async function exportData(request, env) {
     if (!env.EXPORT_TOKEN || authorization !== `Bearer ${env.EXPORT_TOKEN}`) {
         return json(request, env, { error: 'Unauthorized' }, 401);
     }
-    const [locations, daily] = await env.DB.batch([
+    const [locations, daily, recentVisits] = await env.DB.batch([
         env.DB.prepare('SELECT * FROM locations ORDER BY first_seen'),
-        env.DB.prepare('SELECT * FROM daily_locations ORDER BY day, location_key')
+        env.DB.prepare('SELECT * FROM daily_locations ORDER BY day, location_key'),
+        env.DB.prepare(`
+            SELECT id, visited_at, location_key, country_code, region, city,
+                   latitude, longitude, visits
+            FROM recent_visits
+            ORDER BY visited_at, id
+        `)
     ]);
     const date = new Date().toISOString().slice(0, 10);
     return json(request, env, {
         schemaVersion: 1,
         exportedAt: new Date().toISOString(),
         locations: locations.results,
-        dailyLocations: daily.results
+        dailyLocations: daily.results,
+        recentVisits: recentVisits.results
     }, 200, {
         'Cache-Control': 'no-store',
         'Content-Disposition': `attachment; filename="visitor-map-${date}.json"`

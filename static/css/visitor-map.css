@@ -134,6 +134,7 @@
 .visitor-map-details-title {
     position: sticky;
     top: 0;
+    z-index: 1;
     padding: 7px 10px 5px;
     background: #f4f8fb;
     color: #2d78ad;
@@ -154,6 +155,11 @@
 .visitor-map-location-count {
     flex: none;
     color: #72777d;
+}
+
+.visitor-map-location-empty {
+    color: #72777d;
+    font-style: italic;
 }
 
 @media (max-width: 480px) {

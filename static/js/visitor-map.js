@@ -1,5 +1,6 @@
 (() => {
     const state = new WeakMap();
+    const RECENT_VISITS_OPT_OUT_KEY = 'visitor-map-hide-from-recent';
     const MAP = {
         radius: 6381372,
         meridian: 11.5,
@@ -140,24 +141,78 @@
         canvas.addEventListener('pointercancel', finish);
     }
 
+    function relativeVisitTime(value) {
+        const timestamp = Date.parse(value || '');
+        if (!Number.isFinite(timestamp)) return '';
+        const seconds = Math.max(0, Math.floor((Date.now() - timestamp) / 1000));
+        if (seconds < 60) return 'just now';
+        if (seconds < 3600) return `${Math.floor(seconds / 60)} min ago`;
+        if (seconds < 86400) return `${Math.floor(seconds / 3600)} hr ago`;
+        if (seconds < 604800) return `${Math.floor(seconds / 86400)} days ago`;
+        return new Date(timestamp).toLocaleDateString('en-US', {
+            year: 'numeric', month: 'short', day: 'numeric'
+        });
+    }
+
     function renderLocations(widget) {
         const list = widget.querySelector('[data-visitor-location-list]');
         list.replaceChildren();
-        const points = [...(state.get(widget)?.points || [])].sort((a, b) => {
-            const newestFirst = Date.parse(b.lastSeen || '') - Date.parse(a.lastSeen || '');
-            return Number.isNaN(newestFirst) ? 0 : newestFirst;
-        });
-        points.forEach(point => {
+        const visits = [...(state.get(widget)?.recentVisits || [])];
+        if (!visits.length) {
+            const empty = document.createElement('div');
+            empty.className = 'visitor-map-location visitor-map-location-empty';
+            empty.textContent = state.get(widget)?.recentVisitsAvailable
+                ? 'No public visits in the last 30 days.'
+                : 'Recent visit history is not available yet.';
+            list.append(empty);
+            return;
+        }
+        visits.forEach(point => {
             const row = document.createElement('div');
             row.className = 'visitor-map-location';
             const location = document.createElement('span');
             location.textContent = placeName(point) || 'Approximate location';
             const count = document.createElement('span');
             count.className = 'visitor-map-location-count';
-            count.textContent = `${point.visits} ${Number(point.visits) === 1 ? 'visit' : 'visits'}`;
+            const time = relativeVisitTime(point.visitedAt);
+            const amount = Number(point.visits || 1);
+            count.textContent = amount > 1 ? `${amount} visits · ${time}` : time;
             row.append(location, count);
             list.append(row);
         });
+    }
+
+    function trackingDisabled() {
+        try {
+            return localStorage.getItem(RECENT_VISITS_OPT_OUT_KEY) === 'true';
+        } catch (_) {
+            return false;
+        }
+    }
+
+    function setTrackingDisabled(disabled) {
+        try {
+            if (disabled) localStorage.setItem(RECENT_VISITS_OPT_OUT_KEY, 'true');
+            else localStorage.removeItem(RECENT_VISITS_OPT_OUT_KEY);
+            return true;
+        } catch (_) {
+            return false;
+        }
+    }
+
+    function applyPrivateBrowserCommand() {
+        try {
+            const url = new URL(window.location.href);
+            const command = url.searchParams.get('visitor-map');
+            if (command !== 'private' && command !== 'public') return;
+            setTrackingDisabled(command === 'private');
+            url.searchParams.delete('visitor-map');
+            window.history.replaceState(
+                window.history.state,
+                '',
+                `${url.pathname}${url.search}${url.hash}`
+            );
+        } catch (_) {}
     }
 
     function visitorId() {
@@ -184,7 +239,10 @@
             const response = await fetch(`${endpoint}/api/visit`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ visitorId: visitorId() }),
+                body: JSON.stringify({
+                    visitorId: visitorId(),
+                    excludeFromRecent: trackingDisabled()
+                }),
                 credentials: 'omit'
             });
             if (response.ok) return response.json();
@@ -200,7 +258,10 @@
         const canvas = widget.querySelector('[data-visitor-canvas]');
         const summary = widget.querySelector('[data-visitor-summary]');
         const dateRange = widget.querySelector('[data-visitor-date]');
-        state.set(widget, { points: [], zoomIndex: 0, panX: 0, panY: 0 });
+        state.set(widget, {
+            points: [], recentVisits: [], recentVisitsAvailable: false,
+            zoomIndex: 0, panX: 0, panY: 0
+        });
         draw(widget);
         canvas.addEventListener('mousemove', event => showTooltip(widget, event));
         canvas.addEventListener('mouseleave', () => { widget.querySelector('[data-visitor-tooltip]').hidden = true; });
@@ -222,8 +283,13 @@
 
         try {
             const result = await requestStats(widget.dataset.endpoint.replace(/\/$/, ''));
-            state.set(widget, { ...state.get(widget), points: Array.isArray(result.locations) ? result.locations : [] });
-            summary.textContent = `${Number(result.totalVisits || 0).toLocaleString()} Pageviews`;
+            state.set(widget, {
+                ...state.get(widget),
+                points: Array.isArray(result.locations) ? result.locations : [],
+                recentVisits: Array.isArray(result.recentVisits) ? result.recentVisits : [],
+                recentVisitsAvailable: Array.isArray(result.recentVisits)
+            });
+            summary.textContent = `${Number(result.totalVisits || 0).toLocaleString()} Visits`;
             const firstSeen = result.firstSeen || widget.dataset.startDate;
             dateRange.textContent = firstSeen ? `${ordinalDate(firstSeen)} - ${ordinalDate(new Date())}` : '';
             renderLocations(widget);
@@ -239,6 +305,7 @@
         root.querySelectorAll('[data-visitor-map]').forEach(initialize);
     }
 
+    applyPrivateBrowserCommand();
     window.initializeVisitorMaps = initializeVisitorMaps;
     initializeVisitorMaps();
 })();

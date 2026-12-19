@@ -14,6 +14,9 @@ Visitor history is cumulative from the day the Worker is deployed:
   automatically deleted.
 - `daily_locations` stores daily totals by approximate location and is never
   automatically deleted. This is the long-term historical record.
+- `recent_visits` stores the chronological public activity stream. The public
+  API returns visits from the rolling last 30 days in newest-first order, while
+  older rows remain available for private exports.
 - `visitor_days` only prevents one anonymous browser from being counted more
   than once per day. These anonymous hashes contain no location or visit count
   and are removed after eight days. Removing them does not remove or change any
@@ -96,6 +99,24 @@ For long-term preservation, retain at least:
 - one annual SQL export on a second provider or offline drive; and
 - the most recent JSON aggregate export for easy migration to a different map
   backend.
+
+## Hiding the site owner's browser from recent visits
+
+The public map does not infer ownership from an IP address or location, and it
+does not expose an owner control in the interface. On each browser owned by the
+site owner, open the following private setup URL once:
+
+```text
+https://fangsen9000.github.io/?visitor-map=private
+```
+
+The query parameter is removed from the address bar immediately and the
+preference is kept in that browser's local storage, so moving or changing
+networks does not affect it. Repeat this after changing browsers, devices, or
+clearing site data. Hidden visits still increase the lifetime visit total and
+location aggregates, but the browser's rows are removed from the public recent
+visit stream. To undo the preference, open
+`https://fangsen9000.github.io/?visitor-map=public` once.
 
 For a JSON export containing aggregate map history, without anonymous
 deduplication hashes, call:
